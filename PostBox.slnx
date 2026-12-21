@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PostBox.Api/PostBox.Api.csproj" />
+    <Project Path="src/PostBox.Application/PostBox.Application.csproj" />
+    <Project Path="src/PostBox.Infrastructure/PostBox.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PostBox.IntegrationTests/PostBox.IntegrationTests.csproj" />
+    <Project Path="tests/PostBox.UnitTests/PostBox.UnitTests.csproj" />
+  </Folder>
+</Solution>
