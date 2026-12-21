@@ -1,0 +1,12 @@
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Application/bin/Debug/net10.0/PostBox.Application.deps.json
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Application/bin/Debug/net10.0/PostBox.Application.dll
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Application/bin/Debug/net10.0/PostBox.Application.pdb
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Application/obj/Debug/net10.0/PostBox.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Application/obj/Debug/net10.0/PostBox.Application.AssemblyInfoInputs.cache
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Application/obj/Debug/net10.0/PostBox.Application.AssemblyInfo.cs
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Application/obj/Debug/net10.0/PostBox.Application.csproj.CoreCompileInputs.cache
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Application/obj/Debug/net10.0/PostBox.Application.sourcelink.json
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Application/obj/Debug/net10.0/PostBox.Application.dll
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Application/obj/Debug/net10.0/refint/PostBox.Application.dll
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Application/obj/Debug/net10.0/PostBox.Application.pdb
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Application/obj/Debug/net10.0/ref/PostBox.Application.dll

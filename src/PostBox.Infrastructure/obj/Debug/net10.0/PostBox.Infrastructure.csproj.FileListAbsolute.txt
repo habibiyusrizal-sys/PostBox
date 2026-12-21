@@ -1,0 +1,16 @@
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Infrastructure/bin/Debug/net10.0/PostBox.Infrastructure.deps.json
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Infrastructure/bin/Debug/net10.0/PostBox.Infrastructure.dll
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Infrastructure/bin/Debug/net10.0/PostBox.Infrastructure.pdb
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Infrastructure/bin/Debug/net10.0/PostBox.Application.dll
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Infrastructure/bin/Debug/net10.0/PostBox.Application.pdb
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Infrastructure/obj/Debug/net10.0/PostBox.Infrastructure.csproj.AssemblyReference.cache
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Infrastructure/obj/Debug/net10.0/PostBox.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Infrastructure/obj/Debug/net10.0/PostBox.Infrastructure.AssemblyInfoInputs.cache
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Infrastructure/obj/Debug/net10.0/PostBox.Infrastructure.AssemblyInfo.cs
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Infrastructure/obj/Debug/net10.0/PostBox.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Infrastructure/obj/Debug/net10.0/PostBox.Infrastructure.sourcelink.json
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Infrastructure/obj/Debug/net10.0/PostBox..D90C87F3.Up2Date
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Infrastructure/obj/Debug/net10.0/PostBox.Infrastructure.dll
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Infrastructure/obj/Debug/net10.0/refint/PostBox.Infrastructure.dll
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Infrastructure/obj/Debug/net10.0/PostBox.Infrastructure.pdb
+/Users/habibi.yusrizal/Documents/DotnetProjects/PostBox/src/PostBox.Infrastructure/obj/Debug/net10.0/ref/PostBox.Infrastructure.dll
