@@ -1,0 +1,39 @@
+-- ============================================================
+-- 001_CreateIntegrationEventsTable.sql
+-- Idempotent script to create the integration_events table
+-- ============================================================
+
+IF NOT EXISTS (
+    SELECT 1
+    FROM sys.tables t
+    INNER JOIN sys.schemas s ON t.schema_id = s.schema_id
+    WHERE t.name = N'integration_events'
+      AND s.name = N'dbo'
+)
+BEGIN
+    CREATE TABLE [dbo].[integration_events]
+    (
+        [id]            UNIQUEIDENTIFIER NOT NULL,
+        [event_type]    NVARCHAR(150)    NOT NULL,
+        [source_system] NVARCHAR(100)    NOT NULL,
+        [payload]       NVARCHAR(MAX)    NOT NULL,
+        [status]        NVARCHAR(32)     NOT NULL,
+        [created_at]    DATETIMEOFFSET   NOT NULL,
+        [updated_at]    DATETIMEOFFSET   NOT NULL,
+
+        CONSTRAINT [PK_integration_events] PRIMARY KEY CLUSTERED ([id] ASC),
+        CONSTRAINT [CK_integration_events_status] CHECK (
+            [status] IN (N'Pending', N'Processing', N'Completed', N'Failed', N'DeadLetter')
+        )
+    );
+
+    PRINT 'Created table [dbo].[integration_events].';
+END
+ELSE
+BEGIN
+    PRINT 'Table [dbo].[integration_events] already exists. Skipping creation.';
+END
+GO
+
+
+SELECT * FROM integration_events
