@@ -35,5 +35,4 @@ BEGIN
 END
 GO
 
-
 SELECT * FROM integration_events
